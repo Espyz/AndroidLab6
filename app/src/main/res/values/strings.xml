@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Lab6</string>
+    <string name="categoryFood">Еда</string>
+    <string name="categoryClothes">Одежда</string>
+    <string name="categoryToy">Игрушки</string>
+    <string name="fio">Трухар Андрей Леонидович, Т-423901-ИСТ</string>
+</resources>
